@@ -1,0 +1,74 @@
+{
+  "eda": {
+    "n_samples": 11055,
+    "n_features": 30,
+    "missing_values": 0,
+    "duplicate_rows": 5206,
+    "legitimate_count": 6157,
+    "phishing_count": 4898,
+    "top_correlations": {
+      "SSLfinal_State": -0.7147,
+      "URL_of_Anchor": -0.6929,
+      "Prefix_Suffix": -0.3486,
+      "web_traffic": -0.3461,
+      "having_Sub_Domain": -0.2983,
+      "Request_URL": -0.2534,
+      "Links_in_tags": -0.2482,
+      "Domain_registeration_length": 0.2258
+    }
+  },
+  "splits": {
+    "train": 7738,
+    "val": 1658,
+    "test": 1659
+  },
+  "best_knn_k": 3,
+  "test_metrics": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.9343,
+      "precision": 0.9396,
+      "recall": 0.9102,
+      "f1": 0.9247,
+      "roc_auc": 0.9809,
+      "fit_seconds": 0.04
+    },
+    {
+      "model": "k-NN (k=3)",
+      "accuracy": 0.9572,
+      "precision": 0.9598,
+      "recall": 0.9429,
+      "f1": 0.9513,
+      "roc_auc": 0.989,
+      "fit_seconds": 0.002
+    },
+    {
+      "model": "MLP Neural Network",
+      "accuracy": 0.9512,
+      "precision": 0.9504,
+      "recall": 0.9388,
+      "f1": 0.9446,
+      "roc_auc": 0.9927,
+      "fit_seconds": 1.42
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 0.9735,
+      "precision": 0.9739,
+      "recall": 0.966,
+      "f1": 0.9699,
+      "roc_auc": 0.9966,
+      "fit_seconds": 0.826
+    }
+  ],
+  "top_rf_importances": {
+    "SSLfinal_State": 0.3317,
+    "URL_of_Anchor": 0.2402,
+    "web_traffic": 0.073,
+    "having_Sub_Domain": 0.0641,
+    "Links_in_tags": 0.0413,
+    "Prefix_Suffix": 0.0391,
+    "SFH": 0.02,
+    "Links_pointing_to_page": 0.0191
+  }
+}
